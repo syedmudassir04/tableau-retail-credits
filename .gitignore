@@ -1,0 +1,7 @@
+.pbi/
+*.pbix
+*.twbr
+*.hyper
+.venv/
+__pycache__/
+.DS_Store
